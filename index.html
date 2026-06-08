@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IFurniture</title>
+    <!-- style sheet -->
+    <link rel="stylesheet" href="./style.css" />
+    <!-- fontawesome cdn link -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+GB+J:ital,wght@0,100..400;1,100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- navbar -->
+    <nav class="navbar">
+      <!-- brand -->
+      <a class="brand" href="">
+        <i class="fa-solid fa-couch"></i>
+        <span class="brandName">IFurniture</span>
+      </a>
+      <!-- checkbox -->
+      <input type="checkbox" id="check" />
+      <!-- Label include 2 icons -->
+      <label for="check" class="icons">
+        <!-- menu icon-->
+        <i id="menuIcon" class="fa-solid fa-bars"></i>
+        <!-- close icon -->
+        <i id="cancelIcon" class="fa-solid fa-xmark"></i>
+      </label>
+
+      <!-- links -->
+      <ul class="navLinks">
+        <li class="links"><a href="#home" class="link">Home</a></li>
+        <li class="links"><a href="#products" class="link">Products</a></li>
+        <li class="links"><a href="#about" class="link">About</a></li>
+        <li class="links"><a href="#contact" class="link">Contact</a></li>
+      </ul>
+    </nav>
+    <!-- hero section -->
+    <section id="home" class="hero">
+      <!-- text content -->
+      <div class="heroText">
+        <h1 id="heroTitle">Modern Furniture For Your Home</h1>
+        <p id="heroPara">
+          Discover stylish and comfortable furniture for your living
+          room,bedroom and office.
+        </p>
+        <button class="heroButton">Shop Now</button>
+      </div>
+      <!-- iamge content -->
+      <div class="heroImage">
+        <img
+          id="furnitureImage"
+          src="./images/Minimalist Interior Design.png"
+          alt="no image"
+        />
+      </div>
+    </section>
+    <!-- product section -->
+    <section id="products" class="products">
+      <!-- heading -->
+      <h2 class="productHead">Our Products</h2>
+      <!-- product conatiner -->
+      <div class="productContainer">
+        <!-- card 1-->
+        <div class="card">
+          <!-- image -->
+          <img
+            class="cardImg"
+            src="./images/Modern Cream Chair.png"
+            alt="no image"
+          />
+          <!-- product name -->
+          <h3 class="productName">Wooden Chair</h3>
+          <!-- price -->
+          <p class="price">$120</p>
+          <!-- button -->
+          <button class="heroButton">Buy Now</button>
+        </div>
+        <!-- card 2-->
+        <div class="card">
+          <!-- image -->
+          <img
+            class="cardImg"
+            src="./images/Minimalist Living Room with Tufted Sofa.png"
+            alt="no image"
+          />
+          <!-- product name -->
+          <h3 class="productName">Luxuary Sofa</h3>
+          <!-- price -->
+          <p class="price">$450</p>
+          <!-- button -->
+          <button class="heroButton">Buy Now</button>
+        </div>
+        <!-- card 3-->
+        <div class="card">
+          <!-- image -->
+          <img
+            class="cardImg"
+            src="./images/Modern Dining Space.png"
+            alt="no image"
+          />
+          <!-- product name -->
+          <h3 class="productName">Dining Table</h3>
+          <!-- price -->
+          <p class="price">$300</p>
+          <!-- button -->
+          <button class="heroButton">Buy Now</button>
+        </div>
+      </div>
+    </section>
+    <!-- banner -->
+    <section id="about" class="banner">
+      <h2 class="aboutHead">About Us</h2>
+      <p class="aboutPara">
+        At IFurniture, we believe that your home should be a sanctuary—a space
+        that perfectly balances modern elegance with everyday comfort. Founded
+        on the principle that high-quality design should be accessible, we
+        curate and craft pieces that serve as the foundation for your most
+        cherished memories. From the warmth of our artisan wooden chairs to the
+        refined comfort of our signature sofas, every item in our collection is
+        selected for its durability, timeless style, and ability to elevate your
+        living environment. We are dedicated to helping you build a home that is
+        not just furnished, but thoughtfully designed to reflect who you are.
+      </p>
+      <button class="heroButton aboutButton">Lets Talk</button>
+    </section>
+    <!-- footer -->
+    <section id="contact" class="contact">
+      <!-- contactText -->
+      <div class="contactText">
+        <h3 class="contactHead">Contact Us</h3>
+        <h4 class="contactPh">+100-907890</h4>
+        <p class="contactMail">info@gmail.com</p>
+        <!-- icons -->
+        <div class="socialIcons">
+          <a
+            class="smLink"
+            href="https://www.facebook.com/login.php/"
+            target="_blank"
+            ><i class="fa-brands fa-facebook"></i
+          ></a>
+          <a class="smLink" href="https://www.instagram.com/" target="_blank"
+            ><i class="fa-brands fa-instagram"></i
+          ></a>
+          <a class="smLink" href="https://x.com/" target="_blank"
+            ><i class="fa-brands fa-x-twitter"></i
+          ></a>
+        </div>
+      </div>
+      <!-- subscribe -->
+      <div class="subscribe">
+        <h3 class="subscribeHead">Join Our Mail List</h3>
+        <div class="box">
+          <input type="text" placeholder="Email" class="subInput" />
+          <button class="subButton">Subscribe</button>
+        </div>
+      </div>
+    </section>
+    <!-- footer -->
+    <footer class="footer">
+      <p>&copy;May 2026 Design by Luminar Technolab, All Rights Reserved</p>
+    </footer>
+  </body>
+</html>
